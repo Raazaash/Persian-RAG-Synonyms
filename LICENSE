@@ -1,0 +1,16 @@
+Dual License & Attribution Notice
+=================================
+
+1. Data file (`data/synonyms_antonyms_rag_v3.json`):
+   Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+   Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+   Upstream Attribution:
+   - Original Book: Farajollah Khodaparasti (1376 SH / 1997),
+     "فرهنگ جامع واژگان مترادف و متضاد زبان فارسی", Shiraz: Daneshnameh-ye Fars.
+   - Upstream Digital Release: Secretariat of the Supreme Council of Information
+     and Communication Technology (SCICT), Peykaregan Dataset D3911124a
+     (https://www.peykaregan.ir/dataset/%D9%81%D8%B1%D9%87%D9%86%DA%AF-%D8%AC%D8%A7%D9%85%D8%B9-%D9%88%D8%A7%DA%98%DA%AF%D8%A7%D9%86-%D9%85%D8%AA%D8%B1%D8%A7%D8%AF%D9%81-%D9%88-%D9%85%D8%AA%D8%B6%D8%A7%D8%AF-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C), released under Creative Commons Attribution.
+
+2. Source code & test scripts (`examples/*`, `tests/*`):
+   Licensed under the MIT License.
